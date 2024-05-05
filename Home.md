@@ -10,6 +10,8 @@ The HW I designed has the following features:
 - 5V converter for Liligo board
 - optional relay for 12V IGN (a daily reboot of battery BMS)
 - relay EMI protection (TVS) that breaks CAN communication when using LAN cables
+- protection against lead-acid battery discharge below 10V
+- modular screw connectors that enable quick disconnect
 
 
 
