@@ -5,7 +5,7 @@ The HW I designed has the following features:
 - it fits in an IP65 enclosure with lid and connector compartment (FIBOX PC 17/16-FC3, there are also other compatible enclosures from other vendors)
 - it supports both individual wires and LAN cables connection to the battery and inverter
 - both CAN and RS485 routed to the inverter
-- 230V input
+- 230V input - industrial grade AC/DC converter
 - 12V lead acid battery charger
 - 5V converter for Liligo board
 - optional relay for 12V IGN (a daily reboot of battery BMS)
